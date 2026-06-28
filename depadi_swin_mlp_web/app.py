@@ -49,7 +49,7 @@ from flask_cors import CORS
 # Konfigurasi
 # ==========================================
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_PATH = os.path.join(BASE_DIR, "swin_large_mlp_head.h5")
+MODEL_PATH = r"D:\Perlombaan Duniawi\satdat\satdat 2026\depadi_swin_mlp_web\swin_large_mlp_head.h5"
 LABELS_PATH = os.path.join(BASE_DIR, "labels.json")
 
 IMG_SIZE = (224, 224)
